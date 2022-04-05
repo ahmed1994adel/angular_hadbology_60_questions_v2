@@ -1,0 +1,1653 @@
+
+<div class="container"
+    style="
+    background-image:  url(../assets/images/Q60.png);
+    background-repeat: no-repeat;
+    zoom: 75%;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto 1365 / 768;
+    "
+> 
+<!-- width: 1365px;
+height: 768px; -->
+
+    <img src="assets/images/Logo_Ques.png" style="position: absolute;left: 502px;top: 157px;">
+    
+    <div class="container">
+        <img src="assets/images/Grading_screen.png" style="position: absolute;left: 605px;top: 328px;">
+
+        <div class="centered" style="position: absolute;
+        top: 437px;
+        font-size: 40px;
+        font-weight: bold;
+        color: white;
+        font-family: customFont;
+        left: 758px;
+        transform: translate(-50%, -50%);">
+            
+            {{display}}
+
+        </div>
+
+        <div class="centered" style="position: absolute;
+        top: 365px;
+        font-size: 78px;
+        font-weight: bold;
+        color: orange;
+        font-family: customFont;
+        left: 758px;
+        transform: translate(-50%, -50%);">
+            
+            {{total}}
+
+        </div>
+        <div class="centered" style="position: absolute;
+        top: 368px;
+        font-size: 35px;
+        color: orange;
+        font-family: customFont;
+        left: 904px;
+        transform: translate(-50%, -50%);">
+            
+            5
+
+        </div>
+        <div class="centered" style="position: absolute;
+        top: 370px;
+        font-size: 35px;
+        color: orange;
+        font-family: system-ui;
+        left: 631px;
+        transform: translate(-50%, -50%);">
+            
+            1
+
+        </div>
+
+    </div>
+
+    
+    <img src="assets/images/up_button_1.png" style="position: absolute;left: 600px;top: 298px;" (click)="addOne()">
+    <img src="assets/images/up_button_5.png" style="position: absolute;left: 872px;top: 298px;" (click)="addFive()">
+    <img src="assets/images/Down_button_5.png" style="position: absolute;left: 872px;top: 396px;" (click)="minusFive()">
+    <img src="assets/images/Down_button_1.png" style="position: absolute;left: 600px;top: 396px;" (click)="minusOne()">
+
+    <img src="assets/images/Back_button.png" style="position: absolute;left: 283px;top: 414px;" (click)="back()">
+    <img src="assets/images/Next_button.png" style="position: absolute;left: 1205px;top: 414px;" (click)="next()">
+
+    <div class="container">
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1545px;top: 730px;" >
+            <img *ngIf="index == 0" src="assets/images/Q_number_light.png" style="position: absolute;left: 1545px;top: 730px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 750px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1568px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                1
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1490px;top: 730px;" >
+            <img *ngIf="index == 1" src="assets/images/Q_number_light.png" style="position: absolute;left: 1490px;top: 730px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 750px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1512px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                2
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1435px;top: 730px;" >
+            <img *ngIf="index == 2" src="assets/images/Q_number_light.png" style="position: absolute;left: 1435px;top: 730px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 750px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1458px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                3
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1380px;top: 730px;" >
+            <img *ngIf="index == 3" src="assets/images/Q_number_light.png" style="position: absolute;left: 1380px;top: 730px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 750px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1404px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                4
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1325px;top: 730px;" >
+            <img *ngIf="index == 4" src="assets/images/Q_number_light.png" style="position: absolute;left: 1325px;top: 730px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 750px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1348px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                5
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1270px;top: 730px;" >
+            <img *ngIf="index == 5" src="assets/images/Q_number_light.png" style="position: absolute;left: 1270px;top: 730px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 750px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1294px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                6
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1545px;top: 672px;" >
+            <img *ngIf="index == 6" src="assets/images/Q_number_light.png" style="position: absolute;left: 1545px;top: 672px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 695px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1568px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                7
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1490px;top: 672px;" >
+            <img *ngIf="index == 7" src="assets/images/Q_number_light.png" style="position: absolute;left: 1490px;top: 672px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 695px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1512px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                8
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1435px;top: 672px;" >
+            <img *ngIf="index == 8" src="assets/images/Q_number_light.png" style="position: absolute;left: 1435px;top: 672px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 695px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1458px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                9
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1380px;top: 672px;" >
+            <img *ngIf="index == 9" src="assets/images/Q_number_light.png" style="position: absolute;left: 1380px;top: 672px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 695px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1404px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                10
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1325px;top: 672px;" >
+            <img *ngIf="index == 10" src="assets/images/Q_number_light.png" style="position: absolute;left: 1325px;top: 672px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 695px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1348px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                11
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1270px;top: 672px;" >
+            <img *ngIf="index == 11" src="assets/images/Q_number_light.png" style="position: absolute;left: 1270px;top: 672px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 695px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1294px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                12
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1545px;top: 617px;" >
+            <img *ngIf="index == 12" src="assets/images/Q_number_light.png" style="position: absolute;left: 1545px;top: 617px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 640px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1568px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                13
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1490px;top: 617px;" >
+            <img *ngIf="index == 13" src="assets/images/Q_number_light.png" style="position: absolute;left: 1490px;top: 617px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 640px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1512px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                14
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1435px;top: 617px;" >
+            <img *ngIf="index == 14" src="assets/images/Q_number_light.png" style="position: absolute;left: 1435px;top: 617px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 640px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1458px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                15
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1380px;top: 617px;" >
+            <img *ngIf="index == 15" src="assets/images/Q_number_light.png" style="position: absolute;left: 1380px;top: 617px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 640px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1404px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                16
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1325px;top: 617px;" >
+            <img *ngIf="index == 16" src="assets/images/Q_number_light.png" style="position: absolute;left: 1325px;top: 617px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 640px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1348px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                17
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1270px;top: 617px;" >
+            <img *ngIf="index == 17" src="assets/images/Q_number_light.png" style="position: absolute;left: 1270px;top: 617px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 640px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1294px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                18
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1545px;top: 560px;" >
+            <img *ngIf="index == 18" src="assets/images/Q_number_light.png" style="position: absolute;left: 1545px;top: 560px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 585px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1568px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                19
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1490px;top: 560px;" >
+            <img *ngIf="index == 19" src="assets/images/Q_number_light.png" style="position: absolute;left: 1490px;top: 560px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 585px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1512px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                20
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1435px;top: 560px;" >
+            <img *ngIf="index == 20" src="assets/images/Q_number_light.png" style="position: absolute;left: 1435px;top: 560px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 585px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1458px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                21
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1380px;top: 560px;" >
+            <img *ngIf="index == 21" src="assets/images/Q_number_light.png" style="position: absolute;left: 1380px;top: 560px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 585px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1404px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                22
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1325px;top: 560px;" >
+            <img *ngIf="index == 22" src="assets/images/Q_number_light.png" style="position: absolute;left: 1325px;top: 560px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 585px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1348px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                23
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1270px;top: 560px;" >
+            <img *ngIf="index == 23" src="assets/images/Q_number_light.png" style="position: absolute;left: 1270px;top: 560px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 585px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1294px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                24
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1545px;top: 502px;" >
+            <img *ngIf="index == 24" src="assets/images/Q_number_light.png" style="position: absolute;left: 1545px;top: 502px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 525px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1568px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                25
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1490px;top: 502px;" >
+            <img *ngIf="index == 25" src="assets/images/Q_number_light.png" style="position: absolute;left: 1490px;top: 502px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 525px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1512px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                26
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1435px;top: 502px;" >
+            <img *ngIf="index == 26" src="assets/images/Q_number_light.png" style="position: absolute;left: 1435px;top: 502px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 525px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1458px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                27
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1380px;top: 502px;" >
+            <img *ngIf="index == 27" src="assets/images/Q_number_light.png" style="position: absolute;left: 1380px;top: 502px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 525px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1404px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                28
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1325px;top: 502px;" >
+            <img *ngIf="index == 28" src="assets/images/Q_number_light.png" style="position: absolute;left: 1325px;top: 502px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 525px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1348px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                29
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1270px;top: 502px;" >
+            <img *ngIf="index == 29" src="assets/images/Q_number_light.png" style="position: absolute;left: 1270px;top: 502px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 525px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1294px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                30
+    
+            </div>
+        </div>
+
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1545px;top: 445px;" >
+            <img *ngIf="index == 30" src="assets/images/Q_number_light.png" style="position: absolute;left: 1545px;top: 445px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 470px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1568px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                31
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1490px;top: 445px;" >
+            <img *ngIf="index == 31" src="assets/images/Q_number_light.png" style="position: absolute;left: 1490px;top: 445px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 470px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1512px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                32
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1435px;top: 445px;" >
+            <img *ngIf="index == 32" src="assets/images/Q_number_light.png" style="position: absolute;left: 1435px;top: 445px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 470px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1458px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                33
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1380px;top: 445px;" >
+            <img *ngIf="index == 33" src="assets/images/Q_number_light.png" style="position: absolute;left: 1380px;top: 445px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 470px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1404px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                34
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1325px;top: 445px;" >
+            <img *ngIf="index == 34" src="assets/images/Q_number_light.png" style="position: absolute;left: 1325px;top: 445px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 470px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1348px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                35
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1270px;top: 445px;" >
+            <img *ngIf="index == 35" src="assets/images/Q_number_light.png" style="position: absolute;left: 1270px;top: 445px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 470px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1294px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                36
+    
+            </div>
+        </div>
+
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1545px;top: 387px;" >
+            <img *ngIf="index == 36" src="assets/images/Q_number_light.png" style="position: absolute;left: 1545px;top: 387px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 410px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1568px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                37
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1490px;top: 387px;" >
+            <img *ngIf="index == 37" src="assets/images/Q_number_light.png" style="position: absolute;left: 1490px;top: 387px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 410px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1512px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                38
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1435px;top: 387px;" >
+            <img *ngIf="index == 38" src="assets/images/Q_number_light.png" style="position: absolute;left: 1435px;top: 387px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 410px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1458px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                39
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1380px;top: 387px;" >
+            <img *ngIf="index == 39" src="assets/images/Q_number_light.png" style="position: absolute;left: 1380px;top: 387px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 410px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1404px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                40
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1325px;top: 387px;" >
+            <img *ngIf="index == 40" src="assets/images/Q_number_light.png" style="position: absolute;left: 1325px;top: 387px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 410px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1348px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                41
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1270px;top: 387px;" >
+            <img *ngIf="index == 41" src="assets/images/Q_number_light.png" style="position: absolute;left: 1270px;top: 387px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 410px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1294px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                42
+    
+            </div>
+        </div>
+
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1545px;top: 330px;" >
+            <img *ngIf="index == 42" src="assets/images/Q_number_light.png" style="position: absolute;left: 1545px;top: 330px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 355px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1568px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                43
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1490px;top: 330px;" >
+            <img *ngIf="index == 43" src="assets/images/Q_number_light.png" style="position: absolute;left: 1490px;top: 330px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 355px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1512px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                44
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1435px;top: 330px;" >
+            <img *ngIf="index == 44" src="assets/images/Q_number_light.png" style="position: absolute;left: 1435px;top: 330px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 355px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1458px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                45
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1380px;top: 330px;" >
+            <img *ngIf="index == 45" src="assets/images/Q_number_light.png" style="position: absolute;left: 1380px;top: 330px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 355px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1404px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                46
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1325px;top: 330px;" >
+            <img *ngIf="index == 46" src="assets/images/Q_number_light.png" style="position: absolute;left: 1325px;top: 330px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 355px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1348px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                47
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1270px;top: 330px;" >
+            <img *ngIf="index == 47" src="assets/images/Q_number_light.png" style="position: absolute;left: 1270px;top: 330px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 355px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1294px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                48
+    
+            </div>
+        </div>
+
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1545px;top: 275px;" >
+            <img *ngIf="index == 48" src="assets/images/Q_number_light.png" style="position: absolute;left: 1545px;top: 275px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 300px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1568px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                49
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1490px;top: 275px;" >
+            <img *ngIf="index == 49" src="assets/images/Q_number_light.png" style="position: absolute;left: 1490px;top: 275px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 300px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1512px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                50
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1435px;top: 275px;" >
+            <img *ngIf="index == 50" src="assets/images/Q_number_light.png" style="position: absolute;left: 1435px;top: 275px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 300px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1458px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                51
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1380px;top: 275px;" >
+            <img *ngIf="index == 51" src="assets/images/Q_number_light.png" style="position: absolute;left: 1380px;top: 275px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 300px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1404px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                52
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1325px;top: 275px;" >
+            <img *ngIf="index == 52" src="assets/images/Q_number_light.png" style="position: absolute;left: 1325px;top: 275px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 300px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1348px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                53
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1270px;top: 275px;" >
+            <img *ngIf="index == 53" src="assets/images/Q_number_light.png" style="position: absolute;left: 1270px;top: 275px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 300px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1294px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                54
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1545px;top: 220px;" >
+            <img *ngIf="index == 54" src="assets/images/Q_number_light.png" style="position: absolute;left: 1545px;top: 220px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 245px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1568px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                55
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1490px;top: 220px;" >
+            <img *ngIf="index == 55" src="assets/images/Q_number_light.png" style="position: absolute;left: 1490px;top: 220px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 245px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1512px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                56
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1435px;top: 220px;" >
+            <img *ngIf="index == 56" src="assets/images/Q_number_light.png" style="position: absolute;left: 1435px;top: 220px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 245px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1458px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                57
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1380px;top: 220px;" >
+            <img *ngIf="index == 57" src="assets/images/Q_number_light.png" style="position: absolute;left: 1380px;top: 220px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 245px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1404px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                58
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1325px;top: 220px;" >
+            <img *ngIf="index == 58" src="assets/images/Q_number_light.png" style="position: absolute;left: 1325px;top: 220px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 245px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1348px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                59
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/Q_number.png" style="position: absolute;left: 1270px;top: 220px;" >
+            <img *ngIf="index == 59" src="assets/images/Q_number_light.png" style="position: absolute;left: 1270px;top: 220px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 245px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1294px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 56px;
+            height: 56px;
+            ">
+                60
+    
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+    <div class="container">
+
+        <div class="container">
+            <img *ngIf="phone" src="assets/images/Call_buttonX.png" style="position: absolute;left: 845px;top: 763px;" >
+            <img (click)="viewImage('assets/images/habdology_call.png')"  *ngIf="!phone" src="assets/images/Call_button.png" style="position: absolute;left: 845px;top: 763px;">
+        </div>
+        
+        <div (click)="closeImage()" id="myModal" class="modal">
+            <img class="modal-content" id="img01" style="margin-top: 100px;">
+        </div>
+        
+
+        <div class="container">
+            <img (click)="removeOneAnswer(index)" *ngIf="!removeOne" src="assets/images/Delete_answer_button.png" style="position: absolute;left: 727px;top: 763px;">
+            <img *ngIf="removeOne" src="assets/images/Delete_answer_buttonX.png" style="position: absolute;left: 727px;top: 763px;" >
+        </div>
+
+        <div class="container">
+            <img (click)="removeTwoAnswer(index)" *ngIf="!removeTwo" src="assets/images/Delete_two_answers_button.png" style="position: absolute;left: 602px;top: 763px;" >
+            <img *ngIf="removeTwo" src="assets/images/Delete_two_answers_buttonX.png" style="position: absolute;left: 602px;top: 763px;" >
+        </div>
+   
+    </div>
+
+    <div class="container">
+
+        <div class="container">
+            <img src="assets/images/Question_shape.png" style="position: absolute;left: 385px;top: 474px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 513px;
+            font-size: 27px;
+            color: white;
+            font-family: customFont;
+            left: 784px;
+            text-align: center;
+            font-weight: bold;
+            width: 685px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);">
+            
+            <span *ngIf="index != -1">
+                {{lists[index].question}}
+
+            </span>
+
+
+
+            </div>
+        </div>
+
+
+        <div class="container" *ngIf="!firstCkeck" (click)="checkClick(index,'answer1')">
+            <img src="assets/images/Chose_1_Orange.png" style="position: absolute;left: 335px;top: 574px;" >
+            <img *ngIf="index != -1 && lists[index].wrong == 'answer1'" src="assets/images/Chose_1_Red.png" style="position: absolute;left: 335px;top: 574px;" >
+            <img *ngIf="index != -1 && lists[index].right == 'yes' && lists[index].correct == 'answer1'" src="assets/images/Chose_1_Green.png" style="position: absolute;left: 335px;top: 574px;" >
+    
+
+            
+            <div class="centered" style="position: absolute;
+            top: 620px;
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            font-family: customFont;
+            left: 562px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 311px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);">
+
+            <span *ngIf="index != -1">
+                {{lists[index].answer1}}
+
+            </span>
+
+
+            </div>
+        </div>
+
+        <div class="container" *ngIf="firstCkeck" (click)="checkAnswer(index,'answer1')">
+            <img src="assets/images/Chose_1_Gray.png" style="position: absolute;left: 335px;top: 574px;" >
+            <img *ngIf="index != -1 && lists[index].wrong == 'answer1'" src="assets/images/Chose_1_Red.png" style="position: absolute;left: 335px;top: 574px;" >
+            <img *ngIf="index != -1 && lists[index].right == 'yes' && lists[index].correct == 'answer1'" src="assets/images/Chose_1_Green.png" style="position: absolute;left: 335px;top: 574px;" >
+    
+
+            
+            <div class="centered" style="position: absolute;
+            top: 620px;
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            font-family: customFont;
+            left: 562px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 311px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);">
+
+            <span *ngIf="index != -1">
+                {{lists[index].answer1}}
+
+            </span>
+
+
+            </div>
+        </div>
+
+
+        <div class="container" *ngIf="!seconedCkeck" (click)="checkClick(index,'answer2')">
+            <img src="assets/images/Chose_4_Orange.png" style="position: absolute;left: 774px;top: 659px;" >
+            <img *ngIf="index != -1 && lists[index].wrong == 'answer2'" src="assets/images/Chose_4_Red.png" style="position: absolute;left: 774px;top: 659px;" >
+            <img *ngIf="index != -1 && lists[index].right == 'yes' && lists[index].correct == 'answer2'" src="assets/images/Chose_4_Green.png" style="position: absolute;left: 774px;top: 659px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 700px;
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            font-family: customFont;
+            left: 992px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 311px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);">
+
+            <span *ngIf="index != -1">
+                {{lists[index].answer2}}
+
+            </span>
+
+            </div>
+        </div>
+
+        <div class="container" *ngIf="seconedCkeck"  (click)="checkAnswer(index,'answer2')">
+            <img src="assets/images/Chose_4_Gray.png" style="position: absolute;left: 774px;top: 659px;" >
+            <img *ngIf="index != -1 && lists[index].wrong == 'answer2'" src="assets/images/Chose_4_Red.png" style="position: absolute;left: 774px;top: 659px;" >
+            <img *ngIf="index != -1 && lists[index].right == 'yes' && lists[index].correct == 'answer2'" src="assets/images/Chose_4_Green.png" style="position: absolute;left: 774px;top: 659px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 700px;
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            font-family: customFont;
+            left: 992px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 311px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);">
+
+            <span *ngIf="index != -1">
+                {{lists[index].answer2}}
+
+            </span>
+
+            </div>
+        </div>
+
+        <div class="container" *ngIf="!thirdCkeck" (click)="checkClick(index,'answer3')">
+            <img src="assets/images/Chose_3_Orange.png" style="position: absolute;left: 774px;top: 573px;" >
+            <img *ngIf="index != -1 && lists[index].wrong == 'answer3'" src="assets/images/Chose_3_Red.png" style="position: absolute;left: 774px;top: 573px;" >
+            <img *ngIf="index != -1 && lists[index].right == 'yes' && lists[index].correct == 'answer3'" src="assets/images/Chose_3_Green.png" style="position: absolute;left: 774px;top: 573px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 620px;
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            font-family: customFont;
+            left: 992px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 311px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);">
+
+            <span *ngIf="index != -1">
+                {{lists[index].answer3}}
+
+            </span>
+
+
+            </div>
+        </div>
+
+        <div class="container" *ngIf="thirdCkeck" (click)="checkAnswer(index,'answer3')">
+            <img src="assets/images/Chose_3_Gray.png" style="position: absolute;left: 774px;top: 573px;" >
+            <img *ngIf="index != -1 && lists[index].wrong == 'answer3'" src="assets/images/Chose_3_Red.png" style="position: absolute;left: 774px;top: 573px;" >
+            <img *ngIf="index != -1 && lists[index].right == 'yes' && lists[index].correct == 'answer3'" src="assets/images/Chose_3_Green.png" style="position: absolute;left: 774px;top: 573px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 620px;
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            font-family: customFont;
+            left: 992px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 311px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);">
+
+            <span *ngIf="index != -1">
+                {{lists[index].answer3}}
+
+            </span>
+
+
+            </div>
+        </div>
+
+        <div class="container" *ngIf="!fourthCkeck"  (click)="checkClick(index,'answer4')">
+            <img src="assets/images/Chose_2_Orange.png" style="position: absolute;left: 335px;top: 656px;" >
+            <img *ngIf="index != -1 && lists[index].wrong == 'answer4'" src="assets/images/Chose_2_Red.png" style="position: absolute;left: 335px;top: 656px;" >
+            <img *ngIf="index != -1 && lists[index].right == 'yes' && lists[index].correct == 'answer4'" src="assets/images/Chose_2_Green.png" style="position: absolute;left: 335px;top: 656px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 700px;
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            font-family: customFont;
+            left: 549px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 311px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);"
+            
+            >
+
+            <span *ngIf="index != -1">
+                {{lists[index].answer4}}
+
+            </span>
+
+            </div>
+        </div>
+
+        <div class="container" *ngIf="fourthCkeck" (click)="checkAnswer(index,'answer4')">
+            <img src="assets/images/Chose_2_Gray.png" style="position: absolute;left: 335px;top: 656px;" >
+            <img *ngIf="index != -1 && lists[index].wrong == 'answer4'" src="assets/images/Chose_2_Red.png" style="position: absolute;left: 335px;top: 656px;" >
+            <img *ngIf="index != -1 && lists[index].right == 'yes' && lists[index].correct == 'answer4'" src="assets/images/Chose_2_Green.png" style="position: absolute;left: 335px;top: 656px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 700px;
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            font-family: customFont;
+            left: 549px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 311px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);"
+            
+            >
+
+            <span *ngIf="index != -1">
+                {{lists[index].answer4}}
+
+            </span>
+
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+</div>
